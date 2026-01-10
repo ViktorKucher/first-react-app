@@ -1,10 +1,10 @@
 import './App.css';
-import { Counter } from './Counter';
+import { ToDoList } from './ToDoList/ToDoList';
 
 function App() {
   return (
     <div className="App">
-      <Counter />
+      <ToDoList />
     </div>
   );
 }
