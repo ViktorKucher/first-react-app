@@ -9,20 +9,18 @@ export const WeatherPage = () => {
   const [city, setCity] = useState("Kiev");
   const [weather, setWeather] = useState(null);
   const [isSearched, setIsSearched] = useState(true);
-  const fetchWeather = async () => {
-    try {
-      const response = await weatherApi(city);
-      const data = await response.json();
-      return data;
-    } catch (error) {
-      console.error("Error fetching weather data:", error);
-      return null;
-    }
-  };
+
   useEffect(() => {
-    console.log(weather);
-  }, [weather]);
-  useEffect(() => {
+    const fetchWeather = async () => {
+      try {
+        const response = await weatherApi(city);
+        const data = await response.json();
+        return data;
+      } catch (error) {
+        console.error("Error fetching weather data:", error);
+        return null;
+      }
+    };
     if (city && isSearched) {
       fetchWeather().then((data) => {
         setWeather(data);
