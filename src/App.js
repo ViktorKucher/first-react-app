@@ -1,10 +1,10 @@
 import './App.css';
-import { ToDoList } from './ToDoList/ToDoList';
+import { AppRouter } from './AppRouter';
 
 function App() {
   return (
     <div className="App">
-      <ToDoList />
+      <AppRouter />
     </div>
   );
 }
